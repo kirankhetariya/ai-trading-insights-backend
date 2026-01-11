@@ -1,3 +1,5 @@
+![CI](https://github.com/kirankhetariya/ai-trading-insights-backend/actions/workflows/ci.yml/badge.svg)
+
 # AI Trading Insights Backend
 
 This is a backend application built with Node.js and TypeScript. It is designed to handle financial market data, generate analysis using AI, and manage trading strategies and simulations.
